@@ -1,7 +1,7 @@
 {
   "version": "0.99.5",
-  "notes": "本次更新内容：\n· TEST\n· Enter",
-  "url": "https://github.com/ykchengzi/ACLauncher/releases/v0.99.3-beta/ACLauncher-Setup-0.99.4-beta.exe",
-  "sha256": "",
+  "notes": "本次更新内容：\n· 修复游戏窗口检测（枚举 GLFW 窗口，不再漏判）\n· 移除 240 秒启动超时\n· 外置登录 validate 容错，第三方源不再误报令牌失效\n· 外置登录支持记住账户 / 记住密码\n· 项目详情页重做\n· 版本隔离改为三档策略\n· 主页副标题改为每日一言",
+  "url": "https://github.com/ykchengzi/ACLauncher/releases/download/v0.99.5/ACLauncher-Setup-0.99.5-beta.exe",
+  "sha256": "2cf7d57c58fd364b89f93a12aacc85dd7e93b04de1f166dc77555bcfe7e4e3de",
   "mandatory": false
 }
