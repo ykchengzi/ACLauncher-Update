@@ -1,7 +1,7 @@
 {
   "version": "0.99.6",
-  "notes": "本次更新内容：\n· 修复 Windows 11 25H2 等新系统上无法启动的问题（升级 Windows App SDK 至 2.7.0）\n· 自包含部署跳过 Bootstrap，启动速度从约 30 秒缩短到 3 秒\n· 新增 startup.log 启动诊断日志\n\n如果你的启动器双击没反应，请安装此版本。",
+  "notes": "本次更新内容：\n· 修复原版版本无法安装（内置条目改用 vanilla:// 协议）\n· 修复整合包安装到最后一律报错\n· 修复下载对话框不显示详细操作\n· 修复 Windows 11 25H2 等新系统无法启动\n· 启动耗时从约 30 秒缩短到 3 秒",
   "url": "https://gh-proxy.com/https://github.com/ykchengzi/ACLauncher/releases/download/v0.99.6/ACLauncher-Setup-0.99.6-beta.exe",
-  "sha256": "95e5d9db00acad5c738acb4d76c0544588288cffcab94dffeb9c09bf5eef6489",
+  "sha256": "be3967d2eeffca02c482baaed9c8f03f589134444e1ef3d9a2b8f5fcc43dee5d",
   "mandatory": false
 }
