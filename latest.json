@@ -1,7 +1,7 @@
 {
   "version": "0.99.6",
-  "notes": "本次更新内容：\n· 修复原版版本无法安装（内置条目改用 vanilla:// 协议）\n· 修复整合包安装到最后一律报错\n· 修复下载对话框不显示详细操作\n· 修复 Windows 11 25H2 等新系统无法启动\n· 启动耗时从约 30 秒缩短到 3 秒",
+  "notes": "本次更新内容：\n· 修复原版版本无法安装\n· 修复整合包安装到最后一律报错\n· 修复下载对话框不显示详细操作\n· 修正版本合并的库去重逻辑（同库多版本不再同时进入 classpath）\n· 修正加载器安装后定位版本目录的方式\n· Modrinth 整合包按 env.client 过滤服务端专用文件\n· 补下载日志配置文件，修复旧版本资源展开",
   "url": "https://gh-proxy.com/https://github.com/ykchengzi/ACLauncher/releases/download/v0.99.6/ACLauncher-Setup-0.99.6-beta.exe",
-  "sha256": "be3967d2eeffca02c482baaed9c8f03f589134444e1ef3d9a2b8f5fcc43dee5d",
+  "sha256": "a6036a20fe4e51eca12ced92837dc88316900a37fc4db390749bdaf9b62bd2b2",
   "mandatory": false
 }
